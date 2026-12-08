@@ -1,13 +1,15 @@
 ## Hi, I'm Neelanchal Joshi
 
-Astrophysicist at the **Max Planck Institute for Solar System Research**, Göttingen.  
-Recently graduated with a PhD in Physics (June 2026) · Moving to the Netherlands · Open to industry roles from October 2026.
+Quantum Software Engineer at **Groove Quantum**, Delft.  
+PhD in Physics, Max Planck Institute for Solar System Research (2026) · Based in the Netherlands
 
 ---
 
-I build image analysis pipelines for solar physics — processing SDO/HMI imagery at scale to measure large-scale solar flows, and work on instrument characterisation for ESA's upcoming **Vigil/PMI** space mission. My work spans signal processing, inverse modelling, and scientific computing on HPC clusters.
+I work on the quantum software stack at Groove Quantum, a full-stack quantum computing company building everything from the quantum hardware and control systems up to the software that makes them usable.
 
-Before that: dual degree (B.E. Electrical and Electronics Engineering + M.Sc. Physics) from BITS Pilani, satellite engineering at ISRO's Student Satellite Programme, and deep learning research at TIFR Mumbai.
+Before joining Groove, I did my PhD building image analysis pipelines for solar physics. I processed SDO/HMI imagery at scale to measure large-scale solar flows and worked on instrument characterisation for ESA's upcoming **Vigil/PMI** mission. Most of that was signal processing, inverse modelling and scientific computing on HPC clusters.
+
+Earlier: dual degree (B.E. Electrical and Electronics Engineering + M.Sc. Physics) from BITS Pilani, satellite engineering at ISRO's Student Satellite Programme, and deep learning research at TIFR Mumbai.
 
 ---
 
